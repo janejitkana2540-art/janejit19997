@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thai Grilled Chicken Thailand</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff8f2;
+    color:#222;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.8);
+    backdrop-filter:blur(10px);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    color:#ffb347;
+    font-size:28px;
+    font-weight:800;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ffb347;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+    line-height:1.1;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff7b00;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ff9500;
+    transform:translateY(-3px);
+}
+
+.section{
+    max-width:1200px;
+    margin:auto;
+    padding:100px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#222;
+}
+
+.section-title p{
+    color:#777;
+    margin-top:10px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.feature-card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+.feature-card span{
+    font-size:50px;
+}
+
+.feature-card h3{
+    margin:15px 0;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.menu-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.menu-card:hover{
+    transform:translateY(-8px);
+}
+
+.menu-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.menu-info{
+    padding:20px;
+}
+
+.menu-info h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#ff7b00;
+    font-size:24px;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.testimonials{
+    background:#fff1e4;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.review{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+}
+
+.review h4{
+    margin-top:15px;
+}
+
+.cta{
+    background:linear-gradient(135deg,#ff7b00,#ffb347);
+    color:white;
+    text-align:center;
+    border-radius:30px;
+    padding:80px 20px;
+}
+
+.cta h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+footer{
+    background:#111;
+    color:#aaa;
+    text-align:center;
+    padding:40px 20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+.nav-links{
+    display:none;
+}
+
+.cta h2{
+    font-size:34px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">🐔 Thai Chicken</div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Reviews</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Authentic Thai Grilled Chicken</h1>
+        <p>Experience the legendary taste of Thailand's famous charcoal-grilled chicken with traditional herbs and spices.</p>
+        <a href="#" class="btn">Order Now</a>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-title">
+        <h2>Why Customers Love Us</h2>
+        <p>The best grilled chicken experience in Thailand</p>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <span>🔥</span>
+            <h3>Charcoal Grilled</h3>
+            <p>Authentic smoky flavor grilled over natural charcoal.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🌿</span>
+            <h3>Fresh Herbs</h3>
+            <p>Traditional Thai herbs blended daily for maximum flavor.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>⭐</span>
+            <h3>Premium Quality</h3>
+            <p>Carefully selected ingredients and secret family recipes.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-title">
+        <h2>Popular Menu</h2>
+        <p>Our signature dishes</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=800&q=80">
+            <div class="menu-info">
+                <h3>Classic Thai Grilled Chicken</h3>
+                <p>Marinated overnight with Thai herbs.</p>
+                <div class="price">$8.99</div>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80">
+            <div class="menu-info">
+                <h3>Sticky Rice Set</h3>
+                <p>Perfect combination with grilled chicken.</p>
+                <div class="price">$4.99</div>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80">
+            <div class="menu-info">
+                <h3>Spicy Papaya Salad</h3>
+                <p>Fresh and spicy Thai style.</p>
+                <div class="price">$5.99</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section testimonials">
+    <div class="section-title">
+        <h2>Customer Reviews</h2>
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review">
+            ⭐⭐⭐⭐⭐
+            <p>"The most authentic Thai grilled chicken I've ever tasted!"</p>
+            <h4>James Wilson</h4>
+        </div>
+
+        <div class="review">
+            ⭐⭐⭐⭐⭐
+            <p>"Amazing smoky flavor and excellent service."</p>
+            <h4>Emily Brown</h4>
+        </div>
+
+        <div class="review">
+            ⭐⭐⭐⭐⭐
+            <p>"Perfect combination of chicken, sticky rice and papaya salad."</p>
+            <h4>Michael Lee</h4>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="cta">
+        <h2>Ready to Taste Thailand?</h2>
+        <p>Order your favorite grilled chicken today.</p>
+        <br>
+        <a href="#" class="btn">Order Online</a>
+    </div>
+</section>
+
+<footer>
+    <h3>Thai Grilled Chicken Thailand</h3>
+    <p>Authentic Taste • Premium Quality • Fresh Daily</p>
+    <br>
+    <p>© 2026 Thai Chicken Thailand. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
